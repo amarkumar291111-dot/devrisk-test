@@ -1,0 +1,13 @@
+function getUser(user) {
+  return user.name;
+}
+
+const query = "SELECT * FROM users WHERE id = " + userId;
+
+async function loadData() {
+  return fetch("http://example.com/api/data");
+}
+
+function calculateTotal(a, b) {
+  return a + b;
+}
