@@ -1,15 +1,10 @@
+
 function calculateTotal(a, b) {
-  return a + b;
+  const total = a + b;
+  return total;
 }
 
-function getUserName(user) {
-  return user.name;
-}
-
-function validateUser(user) {
-  if (!user) {
-    return false;
-  }
-
-  return true;
+function calculateDiscount(price, discount) {
+  const result = price - discount;
+  return result;
 }
