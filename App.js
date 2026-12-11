@@ -11,3 +11,8 @@ async function loadData() {
 function calculateTotal(a, b) {
   return a + b;
 }
+
+function calculateTotal(a, b) {
+  const total = a + b;
+  return total;
+}
