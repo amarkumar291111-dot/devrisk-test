@@ -14,3 +14,7 @@ function addNumbers(a, b) {
   const total = a + b;
   return total;
 }
+function addNumbers(a, b) {
+  const total = a + b;
+  return total;
+}
