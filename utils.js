@@ -9,3 +9,8 @@ function sumValues(x, y) {
   const result = x + y;
   return result;
 }
+
+function addNumbers(a, b) {
+  const total = a + b;
+  return total;
+}
